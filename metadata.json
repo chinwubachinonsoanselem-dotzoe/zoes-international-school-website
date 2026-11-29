@@ -1,0 +1,6 @@
+{
+  "name": "Zoe's International School",
+  "description": "Official school website and management portal for Zoe's International School, Oroma Etiti Anam, Anambra West LGA, Anambra State, Nigeria. Motto: Producing Sound Minds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
